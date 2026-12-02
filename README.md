@@ -132,4 +132,4 @@ This work is licensed under a
 
 ## Development
 
-Developed with <3 by **BEST Zagreb** for our _(AIBG X)_ (2016) event!
+Developed with <3 by **BEST Zagreb** for our _(AIBG X)_ (2026) event!
